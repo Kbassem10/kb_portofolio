@@ -123,6 +123,54 @@ const projects: Project[] = [
     featured: true,
   },
   {
+    title: "Imhotep FrancoArab",
+    tagline:
+      "Write real Arabic on macOS without an Arabic keyboard — or laptop stickers.",
+    plainDescription:
+      "A free, open-source, 100% offline macOS menu bar utility that lets you type Arabic anywhere using a standard English keyboard via Franco-Arab (Arabizi) transliteration. Toggle it with a single shortcut, pick live Arabic suggestions right under your cursor, and automatically preserve English words, URLs, and code.",
+    technicalDescription:
+      "Native Swift/AppKit macOS 13+ menu bar app statically linked to a sub-2ms Rust transliteration core (imhotep-core) via C ABI. Combines K-best phonetic beam search with macOS's offline NSSpellChecker Arabic dictionary, a listen-only event tap running off the callback thread, Accessibility API cursor-anchored HUD tracking, and local per-user candidate frequency learning.",
+    technologies: [
+      "Rust",
+      "Swift",
+      "AppKit",
+      "macOS",
+      "C ABI",
+      "Next.js",
+      "Open Source",
+    ],
+    category: "Web App",
+    liveUrl: "https://imhotep-francoarab.vercel.app/",
+    githubUrl: "https://github.com/Imhotep-Tech/ImhotepFrancoArab",
+    impact: "Sub-2ms 100% offline Rust engine on macOS 13+",
+    featured: true,
+  },
+  {
+    title: "ImhotepOpenBoard",
+    tagline:
+      "An offline-first project and daily planner for Mac, Android, and Web with encrypted GitHub sync.",
+    plainDescription:
+      "An open-source, local-first project and daily task manager built on OpenBoard and extended for Mac, Android, and Web. Organizes work into dedicated Kanban and List spaces alongside a personal Today ('My Day') list, live Markdown notes, and private end-to-end encrypted sync through your own GitHub repository — with zero accounts or hosted servers.",
+    technicalDescription:
+      "Shared Rust core and 3-way field-level merge engine powering a SwiftUI macOS app (SQLite), a Kotlin/Jetpack Compose Android app bridged via UniFFI (Android Keystore + WorkManager), and a React/TypeScript/WASM offline-first Web PWA (IndexedDB). Features zero-backend client-side E2EE sync (PBKDF2-HMAC-SHA256 + AES-256-GCM) over a private GitHub repo, plus a built-in CLI and MCP server for AI agents.",
+    technologies: [
+      "Rust",
+      "SwiftUI",
+      "Kotlin",
+      "Jetpack Compose",
+      "React",
+      "TypeScript",
+      "WASM",
+      "MCP",
+      "SQLite",
+    ],
+    category: "Web & Mobile App",
+    liveUrl: "https://imhotep-openboard.vercel.app/",
+    githubUrl: "https://github.com/Imhotep-Tech/ImhotepOpenBoard",
+    impact: "4.4 MB Mac app • E2EE sync across Mac, Android & Web",
+    featured: true,
+  },
+  {
     title: "Internal RPA & Workflow Automation",
     tagline:
       "AI-accelerated Python automations connecting Google Sheets, legacy .NET 4 ERP, and API-less web platforms.",

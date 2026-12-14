@@ -49,6 +49,22 @@ export const PROJECTS: Project[] = [
   },
 
   {
+    title: "Imhotep FrancoArab",
+    description: "An open-source, 100% offline macOS menu bar app powered by a sub-2ms Rust core that lets you write real Arabic anywhere using a standard English keyboard.",
+    tags: ["Rust", "Swift", "AppKit", "macOS"],
+    githubUrl: "https://github.com/Imhotep-Tech/ImhotepFrancoArab",
+    liveUrl: "https://imhotep-francoarab.vercel.app/",
+    featured: true,
+  },
+  {
+    title: "ImhotepOpenBoard",
+    description: "An offline-first project and daily task manager for Mac, Android, and Web with Today (My Day), zero-backend encrypted GitHub sync, and built-in AI agent MCP support.",
+    tags: ["Rust", "SwiftUI", "Kotlin", "React", "WASM", "MCP"],
+    githubUrl: "https://github.com/Imhotep-Tech/ImhotepOpenBoard",
+    liveUrl: "https://imhotep-openboard.vercel.app/",
+    featured: true,
+  },
+  {
     title: "Enterprise ERP Development",
     description: "Custom module development and workflow integration across Odoo (via professional internship) and ERPNext.",
     tags: ["Python", "Odoo", "ERPNext"],
